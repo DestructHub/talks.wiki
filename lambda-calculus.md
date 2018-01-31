@@ -12,6 +12,7 @@ Data: 30/01/2018
 * Manoel Vilela
 * Christian Ferraz
 * Pedro HLC
+* Rafael Campos Nunes
 
 ## Gramática formal
 
